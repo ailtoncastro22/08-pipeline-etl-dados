@@ -1,0 +1,4805 @@
+{
+ "data": [
+  {
+   "id": 1,
+   "dados_pessoais": {
+    "nome": "Cliente 1",
+    "email": "cliente1@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-12-18T10:00:00Z"
+  },
+  {
+   "id": 2,
+   "dados_pessoais": {
+    "nome": "Cliente 2",
+    "email": "cliente2@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-01-03T10:00:00Z"
+  },
+  {
+   "id": 3,
+   "dados_pessoais": {
+    "nome": "CLIENTE 3",
+    "email": "cliente3@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-03-12T10:00:00Z"
+  },
+  {
+   "id": 4,
+   "dados_pessoais": {
+    "nome": "Cliente 4",
+    "email": "cliente4@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-06-17T10:00:00Z"
+  },
+  {
+   "id": 5,
+   "dados_pessoais": {
+    "nome": "Cliente 5",
+    "email": "cliente5@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-08-23T10:00:00Z"
+  },
+  {
+   "id": 6,
+   "dados_pessoais": {
+    "nome": "CLIENTE 6",
+    "email": "cliente6@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-06-12T10:00:00Z"
+  },
+  {
+   "id": 7,
+   "dados_pessoais": {
+    "nome": "Cliente 7",
+    "email": "cliente7@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-08-12T10:00:00Z"
+  },
+  {
+   "id": 8,
+   "dados_pessoais": {
+    "nome": "Cliente 8",
+    "email": "cliente8@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-01-11T10:00:00Z"
+  },
+  {
+   "id": 9,
+   "dados_pessoais": {
+    "nome": "Cliente 9",
+    "email": "cliente9@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-09-05T10:00:00Z"
+  },
+  {
+   "id": 10,
+   "dados_pessoais": {
+    "nome": "Cliente 10",
+    "email": "cliente10@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-01-11T10:00:00Z"
+  },
+  {
+   "id": 11,
+   "dados_pessoais": {
+    "nome": "Cliente 11",
+    "email": "cliente11@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-09-26T10:00:00Z"
+  },
+  {
+   "id": 12,
+   "dados_pessoais": {
+    "nome": "Cliente 12",
+    "email": "cliente12@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-06-20T10:00:00Z"
+  },
+  {
+   "id": 13,
+   "dados_pessoais": {
+    "nome": "CLIENTE 13",
+    "email": "cliente13@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-08-15T10:00:00Z"
+  },
+  {
+   "id": 14,
+   "dados_pessoais": {
+    "nome": "CLIENTE 14",
+    "email": "cliente14@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-12-11T10:00:00Z"
+  },
+  {
+   "id": 15,
+   "dados_pessoais": {
+    "nome": "CLIENTE 15",
+    "email": "cliente15@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-07T10:00:00Z"
+  },
+  {
+   "id": 16,
+   "dados_pessoais": {
+    "nome": "Cliente 16",
+    "email": "cliente16@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-09-19T10:00:00Z"
+  },
+  {
+   "id": 17,
+   "dados_pessoais": {
+    "nome": "CLIENTE 17",
+    "email": "cliente17@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-03-15T10:00:00Z"
+  },
+  {
+   "id": 18,
+   "dados_pessoais": {
+    "nome": "Cliente 18",
+    "email": "cliente18@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-10-21T10:00:00Z"
+  },
+  {
+   "id": 19,
+   "dados_pessoais": {
+    "nome": "Cliente 19",
+    "email": "cliente19@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-04-23T10:00:00Z"
+  },
+  {
+   "id": 20,
+   "dados_pessoais": {
+    "nome": "Cliente 20",
+    "email": "cliente20@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-07-13T10:00:00Z"
+  },
+  {
+   "id": 21,
+   "dados_pessoais": {
+    "nome": "Cliente 21",
+    "email": "cliente21@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-03-03T10:00:00Z"
+  },
+  {
+   "id": 22,
+   "dados_pessoais": {
+    "nome": "Cliente 22",
+    "email": "cliente22@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-06-09T10:00:00Z"
+  },
+  {
+   "id": 23,
+   "dados_pessoais": {
+    "nome": "Cliente 23",
+    "email": "cliente23@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-10-20T10:00:00Z"
+  },
+  {
+   "id": 24,
+   "dados_pessoais": {
+    "nome": "Cliente 24",
+    "email": "cliente24email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-04-28T10:00:00Z"
+  },
+  {
+   "id": 25,
+   "dados_pessoais": {
+    "nome": "Cliente 25",
+    "email": "cliente25@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-02-19T10:00:00Z"
+  },
+  {
+   "id": 26,
+   "dados_pessoais": {
+    "nome": "Cliente 26",
+    "email": "cliente26@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-04-18T10:00:00Z"
+  },
+  {
+   "id": 27,
+   "dados_pessoais": {
+    "nome": "CLIENTE 27",
+    "email": "cliente27@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-09-21T10:00:00Z"
+  },
+  {
+   "id": 28,
+   "dados_pessoais": {
+    "nome": "CLIENTE 28",
+    "email": "cliente28@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-06-03T10:00:00Z"
+  },
+  {
+   "id": 29,
+   "dados_pessoais": {
+    "nome": "Cliente 29",
+    "email": "cliente29@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-01-15T10:00:00Z"
+  },
+  {
+   "id": 30,
+   "dados_pessoais": {
+    "nome": "Cliente 30",
+    "email": "cliente30@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-07-22T10:00:00Z"
+  },
+  {
+   "id": 31,
+   "dados_pessoais": {
+    "nome": "CLIENTE 31",
+    "email": "cliente31@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-01-12T10:00:00Z"
+  },
+  {
+   "id": 32,
+   "dados_pessoais": {
+    "nome": "Cliente 32",
+    "email": "cliente32@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-09-11T10:00:00Z"
+  },
+  {
+   "id": 33,
+   "dados_pessoais": {
+    "nome": "Cliente 33",
+    "email": "cliente33@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-07-08T10:00:00Z"
+  },
+  {
+   "id": 34,
+   "dados_pessoais": {
+    "nome": "CLIENTE 34",
+    "email": "cliente34@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-07-20T10:00:00Z"
+  },
+  {
+   "id": 35,
+   "dados_pessoais": {
+    "nome": "CLIENTE 35",
+    "email": "cliente35@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-02-05T10:00:00Z"
+  },
+  {
+   "id": 36,
+   "dados_pessoais": {
+    "nome": "Cliente 36",
+    "email": "cliente36@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-09-05T10:00:00Z"
+  },
+  {
+   "id": 37,
+   "dados_pessoais": {
+    "nome": "CLIENTE 37",
+    "email": "cliente37@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-06T10:00:00Z"
+  },
+  {
+   "id": 38,
+   "dados_pessoais": {
+    "nome": "Cliente 38",
+    "email": "cliente38@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-02-03T10:00:00Z"
+  },
+  {
+   "id": 39,
+   "dados_pessoais": {
+    "nome": "CLIENTE 39",
+    "email": "cliente39@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-02-21T10:00:00Z"
+  },
+  {
+   "id": 40,
+   "dados_pessoais": {
+    "nome": "Cliente 40",
+    "email": "cliente40@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-11-03T10:00:00Z"
+  },
+  {
+   "id": 41,
+   "dados_pessoais": {
+    "nome": "CLIENTE 41",
+    "email": "cliente41@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-04-26T10:00:00Z"
+  },
+  {
+   "id": 42,
+   "dados_pessoais": {
+    "nome": "Cliente 42",
+    "email": "cliente42@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-01-25T10:00:00Z"
+  },
+  {
+   "id": 43,
+   "dados_pessoais": {
+    "nome": "Cliente 43",
+    "email": "cliente43@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-10-05T10:00:00Z"
+  },
+  {
+   "id": 44,
+   "dados_pessoais": {
+    "nome": "CLIENTE 44",
+    "email": "cliente44@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-06-02T10:00:00Z"
+  },
+  {
+   "id": 45,
+   "dados_pessoais": {
+    "nome": "Cliente 45",
+    "email": "cliente45@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-01-15T10:00:00Z"
+  },
+  {
+   "id": 46,
+   "dados_pessoais": {
+    "nome": "CLIENTE 46",
+    "email": "cliente46@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-01-10T10:00:00Z"
+  },
+  {
+   "id": 47,
+   "dados_pessoais": {
+    "nome": "Cliente 47",
+    "email": "cliente47@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-12-16T10:00:00Z"
+  },
+  {
+   "id": 48,
+   "dados_pessoais": {
+    "nome": "Cliente 48",
+    "email": "cliente48@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-03-08T10:00:00Z"
+  },
+  {
+   "id": 49,
+   "dados_pessoais": {
+    "nome": "Cliente 49",
+    "email": "cliente49@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-09-20T10:00:00Z"
+  },
+  {
+   "id": 50,
+   "dados_pessoais": {
+    "nome": "Cliente 50",
+    "email": "cliente50@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-03-03T10:00:00Z"
+  },
+  {
+   "id": 51,
+   "dados_pessoais": {
+    "nome": "Cliente 51",
+    "email": "cliente51@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-09-08T10:00:00Z"
+  },
+  {
+   "id": 52,
+   "dados_pessoais": {
+    "nome": "Cliente 52",
+    "email": "cliente52@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-03-24T10:00:00Z"
+  },
+  {
+   "id": 53,
+   "dados_pessoais": {
+    "nome": "CLIENTE 53",
+    "email": "cliente53@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-01-02T10:00:00Z"
+  },
+  {
+   "id": 54,
+   "dados_pessoais": {
+    "nome": "Cliente 54",
+    "email": "cliente54@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-04-17T10:00:00Z"
+  },
+  {
+   "id": 55,
+   "dados_pessoais": {
+    "nome": "Cliente 55",
+    "email": "cliente55@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-07-22T10:00:00Z"
+  },
+  {
+   "id": 56,
+   "dados_pessoais": {
+    "nome": "Cliente 56",
+    "email": "cliente56@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-09-01T10:00:00Z"
+  },
+  {
+   "id": 57,
+   "dados_pessoais": {
+    "nome": "Cliente 57",
+    "email": "cliente57@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-08-05T10:00:00Z"
+  },
+  {
+   "id": 58,
+   "dados_pessoais": {
+    "nome": "CLIENTE 58",
+    "email": "cliente58@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-10-23T10:00:00Z"
+  },
+  {
+   "id": 59,
+   "dados_pessoais": {
+    "nome": "CLIENTE 59",
+    "email": "cliente59@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-06-15T10:00:00Z"
+  },
+  {
+   "id": 60,
+   "dados_pessoais": {
+    "nome": "Cliente 60",
+    "email": "cliente60@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-09-05T10:00:00Z"
+  },
+  {
+   "id": 61,
+   "dados_pessoais": {
+    "nome": "Cliente 61",
+    "email": "cliente61@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-11-08T10:00:00Z"
+  },
+  {
+   "id": 62,
+   "dados_pessoais": {
+    "nome": "CLIENTE 62",
+    "email": "cliente62@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-06-24T10:00:00Z"
+  },
+  {
+   "id": 63,
+   "dados_pessoais": {
+    "nome": "Cliente 63",
+    "email": "cliente63@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-09-17T10:00:00Z"
+  },
+  {
+   "id": 64,
+   "dados_pessoais": {
+    "nome": "Cliente 64",
+    "email": "cliente64@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-05-11T10:00:00Z"
+  },
+  {
+   "id": 65,
+   "dados_pessoais": {
+    "nome": "Cliente 65",
+    "email": "cliente65@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-06-18T10:00:00Z"
+  },
+  {
+   "id": 66,
+   "dados_pessoais": {
+    "nome": "Cliente 66",
+    "email": "cliente66@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-12-14T10:00:00Z"
+  },
+  {
+   "id": 67,
+   "dados_pessoais": {
+    "nome": "Cliente 67",
+    "email": "cliente67@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-10-26T10:00:00Z"
+  },
+  {
+   "id": 68,
+   "dados_pessoais": {
+    "nome": "Cliente 68",
+    "email": "cliente68@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-05-10T10:00:00Z"
+  },
+  {
+   "id": 69,
+   "dados_pessoais": {
+    "nome": "Cliente 69",
+    "email": "cliente69@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-05-01T10:00:00Z"
+  },
+  {
+   "id": 70,
+   "dados_pessoais": {
+    "nome": "CLIENTE 70",
+    "email": "cliente70@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-04-12T10:00:00Z"
+  },
+  {
+   "id": 71,
+   "dados_pessoais": {
+    "nome": "CLIENTE 71",
+    "email": "cliente71@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-10-21T10:00:00Z"
+  },
+  {
+   "id": 72,
+   "dados_pessoais": {
+    "nome": "Cliente 72",
+    "email": "cliente72@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-10-21T10:00:00Z"
+  },
+  {
+   "id": 73,
+   "dados_pessoais": {
+    "nome": "Cliente 73",
+    "email": "cliente73@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-09-26T10:00:00Z"
+  },
+  {
+   "id": 74,
+   "dados_pessoais": {
+    "nome": "Cliente 74",
+    "email": "cliente74@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-09-08T10:00:00Z"
+  },
+  {
+   "id": 75,
+   "dados_pessoais": {
+    "nome": "Cliente 75",
+    "email": "cliente75@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-04-07T10:00:00Z"
+  },
+  {
+   "id": 76,
+   "dados_pessoais": {
+    "nome": "Cliente 76",
+    "email": "cliente76@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-10-10T10:00:00Z"
+  },
+  {
+   "id": 77,
+   "dados_pessoais": {
+    "nome": "CLIENTE 77",
+    "email": "cliente77@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-01-03T10:00:00Z"
+  },
+  {
+   "id": 78,
+   "dados_pessoais": {
+    "nome": "Cliente 78",
+    "email": "cliente78@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-10-21T10:00:00Z"
+  },
+  {
+   "id": 79,
+   "dados_pessoais": {
+    "nome": "CLIENTE 79",
+    "email": "cliente79@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-09-07T10:00:00Z"
+  },
+  {
+   "id": 80,
+   "dados_pessoais": {
+    "nome": "CLIENTE 80",
+    "email": "cliente80@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-10-04T10:00:00Z"
+  },
+  {
+   "id": 81,
+   "dados_pessoais": {
+    "nome": "Cliente 81",
+    "email": "cliente81@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-05-17T10:00:00Z"
+  },
+  {
+   "id": 82,
+   "dados_pessoais": {
+    "nome": "CLIENTE 82",
+    "email": "cliente82@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-11-20T10:00:00Z"
+  },
+  {
+   "id": 83,
+   "dados_pessoais": {
+    "nome": "Cliente 83",
+    "email": "cliente83@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-09-15T10:00:00Z"
+  },
+  {
+   "id": 84,
+   "dados_pessoais": {
+    "nome": "Cliente 84",
+    "email": "cliente84@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-04-18T10:00:00Z"
+  },
+  {
+   "id": 85,
+   "dados_pessoais": {
+    "nome": "Cliente 85",
+    "email": "cliente85@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-07-12T10:00:00Z"
+  },
+  {
+   "id": 86,
+   "dados_pessoais": {
+    "nome": "Cliente 86",
+    "email": "cliente86@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-05-26T10:00:00Z"
+  },
+  {
+   "id": 87,
+   "dados_pessoais": {
+    "nome": "Cliente 87",
+    "email": "cliente87@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-06-24T10:00:00Z"
+  },
+  {
+   "id": 88,
+   "dados_pessoais": {
+    "nome": "Cliente 88",
+    "email": "cliente88@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-01-14T10:00:00Z"
+  },
+  {
+   "id": 89,
+   "dados_pessoais": {
+    "nome": "Cliente 89",
+    "email": "cliente89@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-11-09T10:00:00Z"
+  },
+  {
+   "id": 90,
+   "dados_pessoais": {
+    "nome": "Cliente 90",
+    "email": "cliente90@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-09-28T10:00:00Z"
+  },
+  {
+   "id": 91,
+   "dados_pessoais": {
+    "nome": "Cliente 91",
+    "email": "cliente91@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-09-11T10:00:00Z"
+  },
+  {
+   "id": 92,
+   "dados_pessoais": {
+    "nome": "Cliente 92",
+    "email": "cliente92@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-07-01T10:00:00Z"
+  },
+  {
+   "id": 93,
+   "dados_pessoais": {
+    "nome": "Cliente 93",
+    "email": "cliente93@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-02-05T10:00:00Z"
+  },
+  {
+   "id": 94,
+   "dados_pessoais": {
+    "nome": "Cliente 94",
+    "email": "cliente94@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-05-13T10:00:00Z"
+  },
+  {
+   "id": 95,
+   "dados_pessoais": {
+    "nome": "CLIENTE 95",
+    "email": "cliente95@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-04-07T10:00:00Z"
+  },
+  {
+   "id": 96,
+   "dados_pessoais": {
+    "nome": "Cliente 96",
+    "email": "cliente96@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-07-17T10:00:00Z"
+  },
+  {
+   "id": 97,
+   "dados_pessoais": {
+    "nome": "CLIENTE 97",
+    "email": "cliente97@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-04-19T10:00:00Z"
+  },
+  {
+   "id": 98,
+   "dados_pessoais": {
+    "nome": "Cliente 98",
+    "email": "cliente98@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-10-15T10:00:00Z"
+  },
+  {
+   "id": 99,
+   "dados_pessoais": {
+    "nome": "CLIENTE 99",
+    "email": "cliente99@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-10-24T10:00:00Z"
+  },
+  {
+   "id": 100,
+   "dados_pessoais": {
+    "nome": "Cliente 100",
+    "email": "cliente100@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-11-15T10:00:00Z"
+  },
+  {
+   "id": 101,
+   "dados_pessoais": {
+    "nome": "CLIENTE 101",
+    "email": "cliente101@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-12-17T10:00:00Z"
+  },
+  {
+   "id": 102,
+   "dados_pessoais": {
+    "nome": "CLIENTE 102",
+    "email": "cliente102@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-03-26T10:00:00Z"
+  },
+  {
+   "id": 103,
+   "dados_pessoais": {
+    "nome": "Cliente 103",
+    "email": "cliente103@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-12-07T10:00:00Z"
+  },
+  {
+   "id": 104,
+   "dados_pessoais": {
+    "nome": "Cliente 104",
+    "email": "cliente104@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-08-25T10:00:00Z"
+  },
+  {
+   "id": 105,
+   "dados_pessoais": {
+    "nome": "CLIENTE 105",
+    "email": "cliente105@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-10-03T10:00:00Z"
+  },
+  {
+   "id": 106,
+   "dados_pessoais": {
+    "nome": "Cliente 106",
+    "email": "cliente106@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-08-11T10:00:00Z"
+  },
+  {
+   "id": 107,
+   "dados_pessoais": {
+    "nome": "CLIENTE 107",
+    "email": "cliente107@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-06-04T10:00:00Z"
+  },
+  {
+   "id": 108,
+   "dados_pessoais": {
+    "nome": "CLIENTE 108",
+    "email": "cliente108@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-02-04T10:00:00Z"
+  },
+  {
+   "id": 109,
+   "dados_pessoais": {
+    "nome": "Cliente 109",
+    "email": "cliente109@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-09-01T10:00:00Z"
+  },
+  {
+   "id": 110,
+   "dados_pessoais": {
+    "nome": "Cliente 110",
+    "email": "cliente110@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-04-15T10:00:00Z"
+  },
+  {
+   "id": 111,
+   "dados_pessoais": {
+    "nome": "Cliente 111",
+    "email": "cliente111@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-03-08T10:00:00Z"
+  },
+  {
+   "id": 112,
+   "dados_pessoais": {
+    "nome": "Cliente 112",
+    "email": "cliente112@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-08-12T10:00:00Z"
+  },
+  {
+   "id": 113,
+   "dados_pessoais": {
+    "nome": "Cliente 113",
+    "email": "cliente113@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-03-13T10:00:00Z"
+  },
+  {
+   "id": 114,
+   "dados_pessoais": {
+    "nome": "Cliente 114",
+    "email": "cliente114@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-08-19T10:00:00Z"
+  },
+  {
+   "id": 115,
+   "dados_pessoais": {
+    "nome": "Cliente 115",
+    "email": "cliente115@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-05-23T10:00:00Z"
+  },
+  {
+   "id": 116,
+   "dados_pessoais": {
+    "nome": "CLIENTE 116",
+    "email": "cliente116@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-03-12T10:00:00Z"
+  },
+  {
+   "id": 117,
+   "dados_pessoais": {
+    "nome": "Cliente 117",
+    "email": "cliente117@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-10-10T10:00:00Z"
+  },
+  {
+   "id": 118,
+   "dados_pessoais": {
+    "nome": "CLIENTE 118",
+    "email": "cliente118@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-05-10T10:00:00Z"
+  },
+  {
+   "id": 119,
+   "dados_pessoais": {
+    "nome": "Cliente 119",
+    "email": "cliente119@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-04-24T10:00:00Z"
+  },
+  {
+   "id": 120,
+   "dados_pessoais": {
+    "nome": "CLIENTE 120",
+    "email": "cliente120@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-10-11T10:00:00Z"
+  },
+  {
+   "id": 121,
+   "dados_pessoais": {
+    "nome": "CLIENTE 121",
+    "email": "cliente121@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-10-01T10:00:00Z"
+  },
+  {
+   "id": 122,
+   "dados_pessoais": {
+    "nome": "CLIENTE 122",
+    "email": "cliente122@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-07-16T10:00:00Z"
+  },
+  {
+   "id": 123,
+   "dados_pessoais": {
+    "nome": "Cliente 123",
+    "email": "cliente123@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-06-26T10:00:00Z"
+  },
+  {
+   "id": 124,
+   "dados_pessoais": {
+    "nome": "Cliente 124",
+    "email": "cliente124@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-10-12T10:00:00Z"
+  },
+  {
+   "id": 125,
+   "dados_pessoais": {
+    "nome": "CLIENTE 125",
+    "email": "cliente125@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-11-22T10:00:00Z"
+  },
+  {
+   "id": 126,
+   "dados_pessoais": {
+    "nome": "CLIENTE 126",
+    "email": "cliente126@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-07-16T10:00:00Z"
+  },
+  {
+   "id": 127,
+   "dados_pessoais": {
+    "nome": "Cliente 127",
+    "email": "cliente127@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-05-03T10:00:00Z"
+  },
+  {
+   "id": 128,
+   "dados_pessoais": {
+    "nome": "Cliente 128",
+    "email": "cliente128@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-11-12T10:00:00Z"
+  },
+  {
+   "id": 129,
+   "dados_pessoais": {
+    "nome": "Cliente 129",
+    "email": "cliente129@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-08-02T10:00:00Z"
+  },
+  {
+   "id": 130,
+   "dados_pessoais": {
+    "nome": "CLIENTE 130",
+    "email": "cliente130@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-12-17T10:00:00Z"
+  },
+  {
+   "id": 131,
+   "dados_pessoais": {
+    "nome": "Cliente 131",
+    "email": "cliente131@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-05-26T10:00:00Z"
+  },
+  {
+   "id": 132,
+   "dados_pessoais": {
+    "nome": "CLIENTE 132",
+    "email": "cliente132@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-06-11T10:00:00Z"
+  },
+  {
+   "id": 133,
+   "dados_pessoais": {
+    "nome": "Cliente 133",
+    "email": "cliente133@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-07-09T10:00:00Z"
+  },
+  {
+   "id": 134,
+   "dados_pessoais": {
+    "nome": "Cliente 134",
+    "email": "cliente134@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-08-16T10:00:00Z"
+  },
+  {
+   "id": 135,
+   "dados_pessoais": {
+    "nome": "CLIENTE 135",
+    "email": "cliente135@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-08-22T10:00:00Z"
+  },
+  {
+   "id": 136,
+   "dados_pessoais": {
+    "nome": "CLIENTE 136",
+    "email": "cliente136@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-07-08T10:00:00Z"
+  },
+  {
+   "id": 137,
+   "dados_pessoais": {
+    "nome": "Cliente 137",
+    "email": "cliente137@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-07-10T10:00:00Z"
+  },
+  {
+   "id": 138,
+   "dados_pessoais": {
+    "nome": "CLIENTE 138",
+    "email": "cliente138@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-16T10:00:00Z"
+  },
+  {
+   "id": 139,
+   "dados_pessoais": {
+    "nome": "Cliente 139",
+    "email": "cliente139@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-05-05T10:00:00Z"
+  },
+  {
+   "id": 140,
+   "dados_pessoais": {
+    "nome": "Cliente 140",
+    "email": "cliente140@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-03-04T10:00:00Z"
+  },
+  {
+   "id": 141,
+   "dados_pessoais": {
+    "nome": "Cliente 141",
+    "email": "cliente141@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-02-26T10:00:00Z"
+  },
+  {
+   "id": 142,
+   "dados_pessoais": {
+    "nome": "CLIENTE 142",
+    "email": "cliente142@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-01-01T10:00:00Z"
+  },
+  {
+   "id": 143,
+   "dados_pessoais": {
+    "nome": "Cliente 143",
+    "email": "cliente143@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-05-28T10:00:00Z"
+  },
+  {
+   "id": 144,
+   "dados_pessoais": {
+    "nome": "Cliente 144",
+    "email": "cliente144@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-03-18T10:00:00Z"
+  },
+  {
+   "id": 145,
+   "dados_pessoais": {
+    "nome": "Cliente 145",
+    "email": "cliente145@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-12-10T10:00:00Z"
+  },
+  {
+   "id": 146,
+   "dados_pessoais": {
+    "nome": "Cliente 146",
+    "email": "cliente146@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-01-10T10:00:00Z"
+  },
+  {
+   "id": 147,
+   "dados_pessoais": {
+    "nome": "Cliente 147",
+    "email": "cliente147@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-06-20T10:00:00Z"
+  },
+  {
+   "id": 148,
+   "dados_pessoais": {
+    "nome": "Cliente 148",
+    "email": "cliente148@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-09-05T10:00:00Z"
+  },
+  {
+   "id": 149,
+   "dados_pessoais": {
+    "nome": "CLIENTE 149",
+    "email": "cliente149@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-08-01T10:00:00Z"
+  },
+  {
+   "id": 150,
+   "dados_pessoais": {
+    "nome": "CLIENTE 150",
+    "email": "cliente150@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-06-13T10:00:00Z"
+  },
+  {
+   "id": 151,
+   "dados_pessoais": {
+    "nome": "Cliente 151",
+    "email": "cliente151@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-07-19T10:00:00Z"
+  },
+  {
+   "id": 152,
+   "dados_pessoais": {
+    "nome": "Cliente 152",
+    "email": "cliente152@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-06-05T10:00:00Z"
+  },
+  {
+   "id": 153,
+   "dados_pessoais": {
+    "nome": "Cliente 153",
+    "email": "cliente153@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-01-15T10:00:00Z"
+  },
+  {
+   "id": 154,
+   "dados_pessoais": {
+    "nome": "Cliente 154",
+    "email": "cliente154@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-06-17T10:00:00Z"
+  },
+  {
+   "id": 155,
+   "dados_pessoais": {
+    "nome": "Cliente 155",
+    "email": "cliente155@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-01-19T10:00:00Z"
+  },
+  {
+   "id": 156,
+   "dados_pessoais": {
+    "nome": "Cliente 156",
+    "email": "cliente156@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-09-17T10:00:00Z"
+  },
+  {
+   "id": 157,
+   "dados_pessoais": {
+    "nome": "Cliente 157",
+    "email": "cliente157@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-10-06T10:00:00Z"
+  },
+  {
+   "id": 158,
+   "dados_pessoais": {
+    "nome": "CLIENTE 158",
+    "email": "cliente158@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-02-15T10:00:00Z"
+  },
+  {
+   "id": 159,
+   "dados_pessoais": {
+    "nome": "CLIENTE 159",
+    "email": "cliente159@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-01-23T10:00:00Z"
+  },
+  {
+   "id": 160,
+   "dados_pessoais": {
+    "nome": "Cliente 160",
+    "email": "cliente160@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-08-21T10:00:00Z"
+  },
+  {
+   "id": 161,
+   "dados_pessoais": {
+    "nome": "Cliente 161",
+    "email": "cliente161@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-09-05T10:00:00Z"
+  },
+  {
+   "id": 162,
+   "dados_pessoais": {
+    "nome": "CLIENTE 162",
+    "email": "cliente162@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-11-13T10:00:00Z"
+  },
+  {
+   "id": 163,
+   "dados_pessoais": {
+    "nome": "CLIENTE 163",
+    "email": "cliente163@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-07-19T10:00:00Z"
+  },
+  {
+   "id": 164,
+   "dados_pessoais": {
+    "nome": "Cliente 164",
+    "email": "cliente164@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-06-17T10:00:00Z"
+  },
+  {
+   "id": 165,
+   "dados_pessoais": {
+    "nome": "CLIENTE 165",
+    "email": "cliente165@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-09-20T10:00:00Z"
+  },
+  {
+   "id": 166,
+   "dados_pessoais": {
+    "nome": "Cliente 166",
+    "email": "cliente166@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-07-12T10:00:00Z"
+  },
+  {
+   "id": 167,
+   "dados_pessoais": {
+    "nome": "Cliente 167",
+    "email": "cliente167@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-10-09T10:00:00Z"
+  },
+  {
+   "id": 168,
+   "dados_pessoais": {
+    "nome": "Cliente 168",
+    "email": "cliente168@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-01-24T10:00:00Z"
+  },
+  {
+   "id": 169,
+   "dados_pessoais": {
+    "nome": "CLIENTE 169",
+    "email": "cliente169@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-07-08T10:00:00Z"
+  },
+  {
+   "id": 170,
+   "dados_pessoais": {
+    "nome": "Cliente 170",
+    "email": "cliente170@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-03-08T10:00:00Z"
+  },
+  {
+   "id": 171,
+   "dados_pessoais": {
+    "nome": "Cliente 171",
+    "email": "cliente171@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-01-13T10:00:00Z"
+  },
+  {
+   "id": 172,
+   "dados_pessoais": {
+    "nome": "CLIENTE 172",
+    "email": "cliente172@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-03-15T10:00:00Z"
+  },
+  {
+   "id": 173,
+   "dados_pessoais": {
+    "nome": "CLIENTE 173",
+    "email": "cliente173@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-05-16T10:00:00Z"
+  },
+  {
+   "id": 174,
+   "dados_pessoais": {
+    "nome": "CLIENTE 174",
+    "email": "cliente174@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-03-01T10:00:00Z"
+  },
+  {
+   "id": 175,
+   "dados_pessoais": {
+    "nome": "Cliente 175",
+    "email": "cliente175@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-03-18T10:00:00Z"
+  },
+  {
+   "id": 176,
+   "dados_pessoais": {
+    "nome": "CLIENTE 176",
+    "email": "cliente176@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-02-25T10:00:00Z"
+  },
+  {
+   "id": 177,
+   "dados_pessoais": {
+    "nome": "Cliente 177",
+    "email": "cliente177@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-13T10:00:00Z"
+  },
+  {
+   "id": 178,
+   "dados_pessoais": {
+    "nome": "Cliente 178",
+    "email": "cliente178@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-18T10:00:00Z"
+  },
+  {
+   "id": 179,
+   "dados_pessoais": {
+    "nome": "CLIENTE 179",
+    "email": "cliente179@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-01-04T10:00:00Z"
+  },
+  {
+   "id": 180,
+   "dados_pessoais": {
+    "nome": "CLIENTE 180",
+    "email": "cliente180@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-07-07T10:00:00Z"
+  },
+  {
+   "id": 181,
+   "dados_pessoais": {
+    "nome": "Cliente 181",
+    "email": "cliente181@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-09-14T10:00:00Z"
+  },
+  {
+   "id": 182,
+   "dados_pessoais": {
+    "nome": "CLIENTE 182",
+    "email": "cliente182@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-04-03T10:00:00Z"
+  },
+  {
+   "id": 183,
+   "dados_pessoais": {
+    "nome": "CLIENTE 183",
+    "email": "cliente183email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-09-17T10:00:00Z"
+  },
+  {
+   "id": 184,
+   "dados_pessoais": {
+    "nome": "Cliente 184",
+    "email": "cliente184@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-02-20T10:00:00Z"
+  },
+  {
+   "id": 185,
+   "dados_pessoais": {
+    "nome": "Cliente 185",
+    "email": "cliente185@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-11-08T10:00:00Z"
+  },
+  {
+   "id": 186,
+   "dados_pessoais": {
+    "nome": "Cliente 186",
+    "email": "cliente186@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-04-21T10:00:00Z"
+  },
+  {
+   "id": 187,
+   "dados_pessoais": {
+    "nome": "Cliente 187",
+    "email": "cliente187@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-08-20T10:00:00Z"
+  },
+  {
+   "id": 188,
+   "dados_pessoais": {
+    "nome": "Cliente 188",
+    "email": "cliente188@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-09-17T10:00:00Z"
+  },
+  {
+   "id": 189,
+   "dados_pessoais": {
+    "nome": "Cliente 189",
+    "email": "cliente189@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-10-22T10:00:00Z"
+  },
+  {
+   "id": 190,
+   "dados_pessoais": {
+    "nome": "Cliente 190",
+    "email": "cliente190@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-12-18T10:00:00Z"
+  },
+  {
+   "id": 191,
+   "dados_pessoais": {
+    "nome": "CLIENTE 191",
+    "email": "cliente191@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-09-25T10:00:00Z"
+  },
+  {
+   "id": 192,
+   "dados_pessoais": {
+    "nome": "CLIENTE 192",
+    "email": "cliente192@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-07-01T10:00:00Z"
+  },
+  {
+   "id": 193,
+   "dados_pessoais": {
+    "nome": "Cliente 193",
+    "email": "cliente193@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-08-13T10:00:00Z"
+  },
+  {
+   "id": 194,
+   "dados_pessoais": {
+    "nome": "Cliente 194",
+    "email": "cliente194@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-02-12T10:00:00Z"
+  },
+  {
+   "id": 195,
+   "dados_pessoais": {
+    "nome": "Cliente 195",
+    "email": "cliente195@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-05-16T10:00:00Z"
+  },
+  {
+   "id": 196,
+   "dados_pessoais": {
+    "nome": "Cliente 196",
+    "email": "cliente196@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-01-06T10:00:00Z"
+  },
+  {
+   "id": 197,
+   "dados_pessoais": {
+    "nome": "Cliente 197",
+    "email": "cliente197@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-02-14T10:00:00Z"
+  },
+  {
+   "id": 198,
+   "dados_pessoais": {
+    "nome": "CLIENTE 198",
+    "email": "cliente198@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-04-03T10:00:00Z"
+  },
+  {
+   "id": 199,
+   "dados_pessoais": {
+    "nome": "CLIENTE 199",
+    "email": "cliente199@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-02-06T10:00:00Z"
+  },
+  {
+   "id": 200,
+   "dados_pessoais": {
+    "nome": "Cliente 200",
+    "email": "cliente200@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-07-05T10:00:00Z"
+  },
+  {
+   "id": 201,
+   "dados_pessoais": {
+    "nome": "Cliente 201",
+    "email": "cliente201@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-07-26T10:00:00Z"
+  },
+  {
+   "id": 202,
+   "dados_pessoais": {
+    "nome": "Cliente 202",
+    "email": "cliente202@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-03-02T10:00:00Z"
+  },
+  {
+   "id": 203,
+   "dados_pessoais": {
+    "nome": "Cliente 203",
+    "email": "cliente203@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-09-23T10:00:00Z"
+  },
+  {
+   "id": 204,
+   "dados_pessoais": {
+    "nome": "Cliente 204",
+    "email": "cliente204@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-06-21T10:00:00Z"
+  },
+  {
+   "id": 205,
+   "dados_pessoais": {
+    "nome": "Cliente 205",
+    "email": "cliente205@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-02-22T10:00:00Z"
+  },
+  {
+   "id": 206,
+   "dados_pessoais": {
+    "nome": "Cliente 206",
+    "email": "cliente206@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-11-15T10:00:00Z"
+  },
+  {
+   "id": 207,
+   "dados_pessoais": {
+    "nome": "CLIENTE 207",
+    "email": "cliente207@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-03-02T10:00:00Z"
+  },
+  {
+   "id": 208,
+   "dados_pessoais": {
+    "nome": "Cliente 208",
+    "email": "cliente208@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-10-15T10:00:00Z"
+  },
+  {
+   "id": 209,
+   "dados_pessoais": {
+    "nome": "Cliente 209",
+    "email": "cliente209@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-05-20T10:00:00Z"
+  },
+  {
+   "id": 210,
+   "dados_pessoais": {
+    "nome": "Cliente 210",
+    "email": "cliente210@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-08-02T10:00:00Z"
+  },
+  {
+   "id": 211,
+   "dados_pessoais": {
+    "nome": "Cliente 211",
+    "email": "cliente211@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-10-16T10:00:00Z"
+  },
+  {
+   "id": 212,
+   "dados_pessoais": {
+    "nome": "Cliente 212",
+    "email": "cliente212@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-03-02T10:00:00Z"
+  },
+  {
+   "id": 213,
+   "dados_pessoais": {
+    "nome": "Cliente 213",
+    "email": "cliente213@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-04-14T10:00:00Z"
+  },
+  {
+   "id": 214,
+   "dados_pessoais": {
+    "nome": "Cliente 214",
+    "email": "cliente214@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-01-13T10:00:00Z"
+  },
+  {
+   "id": 215,
+   "dados_pessoais": {
+    "nome": "Cliente 215",
+    "email": "cliente215email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-04-11T10:00:00Z"
+  },
+  {
+   "id": 216,
+   "dados_pessoais": {
+    "nome": "Cliente 216",
+    "email": "cliente216@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-04-15T10:00:00Z"
+  },
+  {
+   "id": 217,
+   "dados_pessoais": {
+    "nome": "Cliente 217",
+    "email": "cliente217@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-07-02T10:00:00Z"
+  },
+  {
+   "id": 218,
+   "dados_pessoais": {
+    "nome": "CLIENTE 218",
+    "email": "cliente218@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-11-11T10:00:00Z"
+  },
+  {
+   "id": 219,
+   "dados_pessoais": {
+    "nome": "Cliente 219",
+    "email": "cliente219@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-03-17T10:00:00Z"
+  },
+  {
+   "id": 220,
+   "dados_pessoais": {
+    "nome": "Cliente 220",
+    "email": "cliente220@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-06-24T10:00:00Z"
+  },
+  {
+   "id": 221,
+   "dados_pessoais": {
+    "nome": "Cliente 221",
+    "email": "cliente221@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-11-17T10:00:00Z"
+  },
+  {
+   "id": 222,
+   "dados_pessoais": {
+    "nome": "Cliente 222",
+    "email": "cliente222@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-03-11T10:00:00Z"
+  },
+  {
+   "id": 223,
+   "dados_pessoais": {
+    "nome": "Cliente 223",
+    "email": "cliente223@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-06-05T10:00:00Z"
+  },
+  {
+   "id": 224,
+   "dados_pessoais": {
+    "nome": "Cliente 224",
+    "email": "cliente224@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-02-19T10:00:00Z"
+  },
+  {
+   "id": 225,
+   "dados_pessoais": {
+    "nome": "Cliente 225",
+    "email": "cliente225@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-06-19T10:00:00Z"
+  },
+  {
+   "id": 226,
+   "dados_pessoais": {
+    "nome": "Cliente 226",
+    "email": "cliente226@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-08-11T10:00:00Z"
+  },
+  {
+   "id": 227,
+   "dados_pessoais": {
+    "nome": "CLIENTE 227",
+    "email": "cliente227@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-01-08T10:00:00Z"
+  },
+  {
+   "id": 228,
+   "dados_pessoais": {
+    "nome": "Cliente 228",
+    "email": "cliente228@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-06-20T10:00:00Z"
+  },
+  {
+   "id": 229,
+   "dados_pessoais": {
+    "nome": "CLIENTE 229",
+    "email": "cliente229@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-12-14T10:00:00Z"
+  },
+  {
+   "id": 230,
+   "dados_pessoais": {
+    "nome": "CLIENTE 230",
+    "email": "cliente230@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-01-12T10:00:00Z"
+  },
+  {
+   "id": 231,
+   "dados_pessoais": {
+    "nome": "CLIENTE 231",
+    "email": "cliente231@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-01-18T10:00:00Z"
+  },
+  {
+   "id": 232,
+   "dados_pessoais": {
+    "nome": "Cliente 232",
+    "email": "cliente232@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-11-11T10:00:00Z"
+  },
+  {
+   "id": 233,
+   "dados_pessoais": {
+    "nome": "Cliente 233",
+    "email": "cliente233@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-01T10:00:00Z"
+  },
+  {
+   "id": 234,
+   "dados_pessoais": {
+    "nome": "Cliente 234",
+    "email": "cliente234email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-05-20T10:00:00Z"
+  },
+  {
+   "id": 235,
+   "dados_pessoais": {
+    "nome": "Cliente 235",
+    "email": "cliente235@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-01-08T10:00:00Z"
+  },
+  {
+   "id": 236,
+   "dados_pessoais": {
+    "nome": "Cliente 236",
+    "email": "cliente236@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-01-18T10:00:00Z"
+  },
+  {
+   "id": 237,
+   "dados_pessoais": {
+    "nome": "Cliente 237",
+    "email": "cliente237@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-11-03T10:00:00Z"
+  },
+  {
+   "id": 238,
+   "dados_pessoais": {
+    "nome": "Cliente 238",
+    "email": "cliente238@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-07-12T10:00:00Z"
+  },
+  {
+   "id": 239,
+   "dados_pessoais": {
+    "nome": "Cliente 239",
+    "email": "cliente239@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-11-03T10:00:00Z"
+  },
+  {
+   "id": 240,
+   "dados_pessoais": {
+    "nome": "Cliente 240",
+    "email": "cliente240@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-07-19T10:00:00Z"
+  },
+  {
+   "id": 241,
+   "dados_pessoais": {
+    "nome": "Cliente 241",
+    "email": "cliente241@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-04-05T10:00:00Z"
+  },
+  {
+   "id": 242,
+   "dados_pessoais": {
+    "nome": "Cliente 242",
+    "email": "cliente242@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-09-16T10:00:00Z"
+  },
+  {
+   "id": 243,
+   "dados_pessoais": {
+    "nome": "Cliente 243",
+    "email": "cliente243@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-07-13T10:00:00Z"
+  },
+  {
+   "id": 244,
+   "dados_pessoais": {
+    "nome": "CLIENTE 244",
+    "email": "cliente244@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-05-08T10:00:00Z"
+  },
+  {
+   "id": 245,
+   "dados_pessoais": {
+    "nome": "Cliente 245",
+    "email": "cliente245@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-12-11T10:00:00Z"
+  },
+  {
+   "id": 246,
+   "dados_pessoais": {
+    "nome": "Cliente 246",
+    "email": "cliente246@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-09-11T10:00:00Z"
+  },
+  {
+   "id": 247,
+   "dados_pessoais": {
+    "nome": "Cliente 247",
+    "email": "cliente247email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-03-19T10:00:00Z"
+  },
+  {
+   "id": 248,
+   "dados_pessoais": {
+    "nome": "Cliente 248",
+    "email": "cliente248@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-22T10:00:00Z"
+  },
+  {
+   "id": 249,
+   "dados_pessoais": {
+    "nome": "Cliente 249",
+    "email": "cliente249email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-05-11T10:00:00Z"
+  },
+  {
+   "id": 250,
+   "dados_pessoais": {
+    "nome": "Cliente 250",
+    "email": "cliente250email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-08-06T10:00:00Z"
+  },
+  {
+   "id": 251,
+   "dados_pessoais": {
+    "nome": "Cliente 251",
+    "email": "cliente251@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-01-20T10:00:00Z"
+  },
+  {
+   "id": 252,
+   "dados_pessoais": {
+    "nome": "Cliente 252",
+    "email": "cliente252@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-07-11T10:00:00Z"
+  },
+  {
+   "id": 253,
+   "dados_pessoais": {
+    "nome": "CLIENTE 253",
+    "email": "cliente253@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-08-12T10:00:00Z"
+  },
+  {
+   "id": 254,
+   "dados_pessoais": {
+    "nome": "CLIENTE 254",
+    "email": "cliente254@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-09-20T10:00:00Z"
+  },
+  {
+   "id": 255,
+   "dados_pessoais": {
+    "nome": "CLIENTE 255",
+    "email": "cliente255@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-03-13T10:00:00Z"
+  },
+  {
+   "id": 256,
+   "dados_pessoais": {
+    "nome": "CLIENTE 256",
+    "email": "cliente256@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-01-24T10:00:00Z"
+  },
+  {
+   "id": 257,
+   "dados_pessoais": {
+    "nome": "Cliente 257",
+    "email": "cliente257@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-10-05T10:00:00Z"
+  },
+  {
+   "id": 258,
+   "dados_pessoais": {
+    "nome": "Cliente 258",
+    "email": "cliente258@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-06-14T10:00:00Z"
+  },
+  {
+   "id": 259,
+   "dados_pessoais": {
+    "nome": "Cliente 259",
+    "email": "cliente259@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-08-08T10:00:00Z"
+  },
+  {
+   "id": 260,
+   "dados_pessoais": {
+    "nome": "Cliente 260",
+    "email": "cliente260@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-07-02T10:00:00Z"
+  },
+  {
+   "id": 261,
+   "dados_pessoais": {
+    "nome": "Cliente 261",
+    "email": "cliente261@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-10-06T10:00:00Z"
+  },
+  {
+   "id": 262,
+   "dados_pessoais": {
+    "nome": "CLIENTE 262",
+    "email": "cliente262@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-10-22T10:00:00Z"
+  },
+  {
+   "id": 263,
+   "dados_pessoais": {
+    "nome": "CLIENTE 263",
+    "email": "cliente263@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-02-28T10:00:00Z"
+  },
+  {
+   "id": 264,
+   "dados_pessoais": {
+    "nome": "CLIENTE 264",
+    "email": "cliente264@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-03-16T10:00:00Z"
+  },
+  {
+   "id": 265,
+   "dados_pessoais": {
+    "nome": "Cliente 265",
+    "email": "cliente265@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-15T10:00:00Z"
+  },
+  {
+   "id": 266,
+   "dados_pessoais": {
+    "nome": "Cliente 266",
+    "email": "cliente266@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-12-23T10:00:00Z"
+  },
+  {
+   "id": 267,
+   "dados_pessoais": {
+    "nome": "Cliente 267",
+    "email": "cliente267@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-07-24T10:00:00Z"
+  },
+  {
+   "id": 268,
+   "dados_pessoais": {
+    "nome": "Cliente 268",
+    "email": "cliente268@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-06-09T10:00:00Z"
+  },
+  {
+   "id": 269,
+   "dados_pessoais": {
+    "nome": "Cliente 269",
+    "email": "cliente269@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-01T10:00:00Z"
+  },
+  {
+   "id": 270,
+   "dados_pessoais": {
+    "nome": "Cliente 270",
+    "email": "cliente270@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-03-22T10:00:00Z"
+  },
+  {
+   "id": 271,
+   "dados_pessoais": {
+    "nome": "Cliente 271",
+    "email": "cliente271@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-05-14T10:00:00Z"
+  },
+  {
+   "id": 272,
+   "dados_pessoais": {
+    "nome": "Cliente 272",
+    "email": "cliente272@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-07-07T10:00:00Z"
+  },
+  {
+   "id": 273,
+   "dados_pessoais": {
+    "nome": "Cliente 273",
+    "email": "cliente273@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-07-11T10:00:00Z"
+  },
+  {
+   "id": 274,
+   "dados_pessoais": {
+    "nome": "CLIENTE 274",
+    "email": "cliente274@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-07-28T10:00:00Z"
+  },
+  {
+   "id": 275,
+   "dados_pessoais": {
+    "nome": "Cliente 275",
+    "email": "cliente275@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-02-05T10:00:00Z"
+  },
+  {
+   "id": 276,
+   "dados_pessoais": {
+    "nome": "CLIENTE 276",
+    "email": "cliente276@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-02-07T10:00:00Z"
+  },
+  {
+   "id": 277,
+   "dados_pessoais": {
+    "nome": "CLIENTE 277",
+    "email": "cliente277@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-02-03T10:00:00Z"
+  },
+  {
+   "id": 278,
+   "dados_pessoais": {
+    "nome": "Cliente 278",
+    "email": "cliente278@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-10-27T10:00:00Z"
+  },
+  {
+   "id": 279,
+   "dados_pessoais": {
+    "nome": "CLIENTE 279",
+    "email": "cliente279@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-11-21T10:00:00Z"
+  },
+  {
+   "id": 280,
+   "dados_pessoais": {
+    "nome": "Cliente 280",
+    "email": "cliente280@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-01-27T10:00:00Z"
+  },
+  {
+   "id": 281,
+   "dados_pessoais": {
+    "nome": "Cliente 281",
+    "email": "cliente281@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-10-19T10:00:00Z"
+  },
+  {
+   "id": 282,
+   "dados_pessoais": {
+    "nome": "Cliente 282",
+    "email": "cliente282@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-14T10:00:00Z"
+  },
+  {
+   "id": 283,
+   "dados_pessoais": {
+    "nome": "Cliente 283",
+    "email": "cliente283@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-03-18T10:00:00Z"
+  },
+  {
+   "id": 284,
+   "dados_pessoais": {
+    "nome": "Cliente 284",
+    "email": "cliente284@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-12-21T10:00:00Z"
+  },
+  {
+   "id": 285,
+   "dados_pessoais": {
+    "nome": "Cliente 285",
+    "email": "cliente285@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-12-05T10:00:00Z"
+  },
+  {
+   "id": 286,
+   "dados_pessoais": {
+    "nome": "Cliente 286",
+    "email": "cliente286@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-11-19T10:00:00Z"
+  },
+  {
+   "id": 287,
+   "dados_pessoais": {
+    "nome": "Cliente 287",
+    "email": "cliente287@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-08-17T10:00:00Z"
+  },
+  {
+   "id": 288,
+   "dados_pessoais": {
+    "nome": "Cliente 288",
+    "email": "cliente288@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-10T10:00:00Z"
+  },
+  {
+   "id": 289,
+   "dados_pessoais": {
+    "nome": "CLIENTE 289",
+    "email": "cliente289@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rj"
+   },
+   "criado_em": "2024-04-09T10:00:00Z"
+  },
+  {
+   "id": 290,
+   "dados_pessoais": {
+    "nome": "Cliente 290",
+    "email": "cliente290@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-11-07T10:00:00Z"
+  },
+  {
+   "id": 291,
+   "dados_pessoais": {
+    "nome": "Cliente 291",
+    "email": "cliente291@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-04-03T10:00:00Z"
+  },
+  {
+   "id": 292,
+   "dados_pessoais": {
+    "nome": "Cliente 292",
+    "email": "cliente292@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-02-28T10:00:00Z"
+  },
+  {
+   "id": 293,
+   "dados_pessoais": {
+    "nome": "CLIENTE 293",
+    "email": "cliente293@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-06-10T10:00:00Z"
+  },
+  {
+   "id": 294,
+   "dados_pessoais": {
+    "nome": "Cliente 294",
+    "email": "cliente294@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-12-24T10:00:00Z"
+  },
+  {
+   "id": 295,
+   "dados_pessoais": {
+    "nome": "Cliente 295",
+    "email": "cliente295@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-01-16T10:00:00Z"
+  },
+  {
+   "id": 296,
+   "dados_pessoais": {
+    "nome": "CLIENTE 296",
+    "email": "cliente296@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-12-13T10:00:00Z"
+  },
+  {
+   "id": 297,
+   "dados_pessoais": {
+    "nome": "Cliente 297",
+    "email": "cliente297email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-01-03T10:00:00Z"
+  },
+  {
+   "id": 298,
+   "dados_pessoais": {
+    "nome": "Cliente 298",
+    "email": "cliente298@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-05-20T10:00:00Z"
+  },
+  {
+   "id": 299,
+   "dados_pessoais": {
+    "nome": "Cliente 299",
+    "email": "cliente299@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-04-03T10:00:00Z"
+  },
+  {
+   "id": 300,
+   "dados_pessoais": {
+    "nome": "Cliente 300",
+    "email": "cliente300email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-11-09T10:00:00Z"
+  },
+  {
+   "id": 301,
+   "dados_pessoais": {
+    "nome": "Cliente 301",
+    "email": "cliente301@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-05-23T10:00:00Z"
+  },
+  {
+   "id": 302,
+   "dados_pessoais": {
+    "nome": "Cliente 302",
+    "email": "cliente302email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sc"
+   },
+   "criado_em": "2024-12-26T10:00:00Z"
+  },
+  {
+   "id": 303,
+   "dados_pessoais": {
+    "nome": "Cliente 303",
+    "email": "cliente303@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-07-11T10:00:00Z"
+  },
+  {
+   "id": 304,
+   "dados_pessoais": {
+    "nome": "Cliente 304",
+    "email": "cliente304@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-04-04T10:00:00Z"
+  },
+  {
+   "id": 305,
+   "dados_pessoais": {
+    "nome": "Cliente 305",
+    "email": "cliente305email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-01-03T10:00:00Z"
+  },
+  {
+   "id": 306,
+   "dados_pessoais": {
+    "nome": "Cliente 306",
+    "email": "cliente306@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-08-01T10:00:00Z"
+  },
+  {
+   "id": 307,
+   "dados_pessoais": {
+    "nome": "CLIENTE 307",
+    "email": "cliente307@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-11-28T10:00:00Z"
+  },
+  {
+   "id": 308,
+   "dados_pessoais": {
+    "nome": "CLIENTE 308",
+    "email": "cliente308@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-04-26T10:00:00Z"
+  },
+  {
+   "id": 309,
+   "dados_pessoais": {
+    "nome": "Cliente 309",
+    "email": "cliente309@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-02-22T10:00:00Z"
+  },
+  {
+   "id": 310,
+   "dados_pessoais": {
+    "nome": "Cliente 310",
+    "email": "cliente310@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-01-12T10:00:00Z"
+  },
+  {
+   "id": 311,
+   "dados_pessoais": {
+    "nome": "Cliente 311",
+    "email": "cliente311@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-11-14T10:00:00Z"
+  },
+  {
+   "id": 312,
+   "dados_pessoais": {
+    "nome": "CLIENTE 312",
+    "email": "cliente312@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-03-12T10:00:00Z"
+  },
+  {
+   "id": 313,
+   "dados_pessoais": {
+    "nome": "CLIENTE 313",
+    "email": "cliente313@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-10-20T10:00:00Z"
+  },
+  {
+   "id": 314,
+   "dados_pessoais": {
+    "nome": "Cliente 314",
+    "email": "cliente314@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-08-25T10:00:00Z"
+  },
+  {
+   "id": 315,
+   "dados_pessoais": {
+    "nome": "Cliente 315",
+    "email": "cliente315@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-12-08T10:00:00Z"
+  },
+  {
+   "id": 316,
+   "dados_pessoais": {
+    "nome": "CLIENTE 316",
+    "email": "cliente316@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-05-25T10:00:00Z"
+  },
+  {
+   "id": 317,
+   "dados_pessoais": {
+    "nome": "Cliente 317",
+    "email": "cliente317@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-03-12T10:00:00Z"
+  },
+  {
+   "id": 318,
+   "dados_pessoais": {
+    "nome": "CLIENTE 318",
+    "email": "cliente318@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-05-01T10:00:00Z"
+  },
+  {
+   "id": 319,
+   "dados_pessoais": {
+    "nome": "Cliente 319",
+    "email": "cliente319@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-12-15T10:00:00Z"
+  },
+  {
+   "id": 320,
+   "dados_pessoais": {
+    "nome": "Cliente 320",
+    "email": "cliente320@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-07-10T10:00:00Z"
+  },
+  {
+   "id": 321,
+   "dados_pessoais": {
+    "nome": "Cliente 321",
+    "email": "cliente321@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-08-09T10:00:00Z"
+  },
+  {
+   "id": 322,
+   "dados_pessoais": {
+    "nome": "Cliente 322",
+    "email": "cliente322@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-12-13T10:00:00Z"
+  },
+  {
+   "id": 323,
+   "dados_pessoais": {
+    "nome": "Cliente 323",
+    "email": "cliente323@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-10-28T10:00:00Z"
+  },
+  {
+   "id": 324,
+   "dados_pessoais": {
+    "nome": "CLIENTE 324",
+    "email": "cliente324@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-07-24T10:00:00Z"
+  },
+  {
+   "id": 325,
+   "dados_pessoais": {
+    "nome": "Cliente 325",
+    "email": "cliente325@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-06-21T10:00:00Z"
+  },
+  {
+   "id": 326,
+   "dados_pessoais": {
+    "nome": "Cliente 326",
+    "email": "cliente326@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-01-24T10:00:00Z"
+  },
+  {
+   "id": 327,
+   "dados_pessoais": {
+    "nome": "Cliente 327",
+    "email": "cliente327@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-04-10T10:00:00Z"
+  },
+  {
+   "id": 328,
+   "dados_pessoais": {
+    "nome": "Cliente 328",
+    "email": "cliente328@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-12-03T10:00:00Z"
+  },
+  {
+   "id": 329,
+   "dados_pessoais": {
+    "nome": "CLIENTE 329",
+    "email": "cliente329@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-02-16T10:00:00Z"
+  },
+  {
+   "id": 330,
+   "dados_pessoais": {
+    "nome": "Cliente 330",
+    "email": "cliente330@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-12-16T10:00:00Z"
+  },
+  {
+   "id": 331,
+   "dados_pessoais": {
+    "nome": "Cliente 331",
+    "email": "cliente331@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-04-27T10:00:00Z"
+  },
+  {
+   "id": 332,
+   "dados_pessoais": {
+    "nome": "CLIENTE 332",
+    "email": "cliente332@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-05-07T10:00:00Z"
+  },
+  {
+   "id": 333,
+   "dados_pessoais": {
+    "nome": "Cliente 333",
+    "email": "cliente333@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-06-10T10:00:00Z"
+  },
+  {
+   "id": 334,
+   "dados_pessoais": {
+    "nome": "CLIENTE 334",
+    "email": "cliente334@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-05-05T10:00:00Z"
+  },
+  {
+   "id": 335,
+   "dados_pessoais": {
+    "nome": "CLIENTE 335",
+    "email": "cliente335@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-03-27T10:00:00Z"
+  },
+  {
+   "id": 336,
+   "dados_pessoais": {
+    "nome": "Cliente 336",
+    "email": "cliente336@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-04-06T10:00:00Z"
+  },
+  {
+   "id": 337,
+   "dados_pessoais": {
+    "nome": "Cliente 337",
+    "email": "cliente337@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-12-09T10:00:00Z"
+  },
+  {
+   "id": 338,
+   "dados_pessoais": {
+    "nome": "Cliente 338",
+    "email": "cliente338@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-08-07T10:00:00Z"
+  },
+  {
+   "id": 339,
+   "dados_pessoais": {
+    "nome": "CLIENTE 339",
+    "email": "cliente339@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-05-23T10:00:00Z"
+  },
+  {
+   "id": 340,
+   "dados_pessoais": {
+    "nome": "CLIENTE 340",
+    "email": "cliente340@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-08-10T10:00:00Z"
+  },
+  {
+   "id": 341,
+   "dados_pessoais": {
+    "nome": "Cliente 341",
+    "email": "cliente341@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-11-26T10:00:00Z"
+  },
+  {
+   "id": 342,
+   "dados_pessoais": {
+    "nome": "Cliente 342",
+    "email": "cliente342@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-06-10T10:00:00Z"
+  },
+  {
+   "id": 343,
+   "dados_pessoais": {
+    "nome": "Cliente 343",
+    "email": "cliente343@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-03-02T10:00:00Z"
+  },
+  {
+   "id": 344,
+   "dados_pessoais": {
+    "nome": "Cliente 344",
+    "email": "cliente344@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-03-14T10:00:00Z"
+  },
+  {
+   "id": 345,
+   "dados_pessoais": {
+    "nome": "CLIENTE 345",
+    "email": "cliente345@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-12-24T10:00:00Z"
+  },
+  {
+   "id": 346,
+   "dados_pessoais": {
+    "nome": "Cliente 346",
+    "email": "cliente346@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-10-24T10:00:00Z"
+  },
+  {
+   "id": 347,
+   "dados_pessoais": {
+    "nome": "Cliente 347",
+    "email": "cliente347@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-03-05T10:00:00Z"
+  },
+  {
+   "id": 348,
+   "dados_pessoais": {
+    "nome": "Cliente 348",
+    "email": "cliente348@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-05-17T10:00:00Z"
+  },
+  {
+   "id": 349,
+   "dados_pessoais": {
+    "nome": "Cliente 349",
+    "email": "cliente349@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-06-18T10:00:00Z"
+  },
+  {
+   "id": 350,
+   "dados_pessoais": {
+    "nome": "Cliente 350",
+    "email": "cliente350@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-02-26T10:00:00Z"
+  },
+  {
+   "id": 351,
+   "dados_pessoais": {
+    "nome": "CLIENTE 351",
+    "email": "cliente351@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-12-02T10:00:00Z"
+  },
+  {
+   "id": 352,
+   "dados_pessoais": {
+    "nome": "Cliente 352",
+    "email": "cliente352@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-08-07T10:00:00Z"
+  },
+  {
+   "id": 353,
+   "dados_pessoais": {
+    "nome": "Cliente 353",
+    "email": "cliente353@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-02-09T10:00:00Z"
+  },
+  {
+   "id": 354,
+   "dados_pessoais": {
+    "nome": "Cliente 354",
+    "email": "cliente354@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-01-13T10:00:00Z"
+  },
+  {
+   "id": 355,
+   "dados_pessoais": {
+    "nome": "Cliente 355",
+    "email": "cliente355@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-08-03T10:00:00Z"
+  },
+  {
+   "id": 356,
+   "dados_pessoais": {
+    "nome": "Cliente 356",
+    "email": "cliente356@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-06-27T10:00:00Z"
+  },
+  {
+   "id": 357,
+   "dados_pessoais": {
+    "nome": "Cliente 357",
+    "email": "cliente357@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-09-18T10:00:00Z"
+  },
+  {
+   "id": 358,
+   "dados_pessoais": {
+    "nome": "Cliente 358",
+    "email": "cliente358@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-07-08T10:00:00Z"
+  },
+  {
+   "id": 359,
+   "dados_pessoais": {
+    "nome": "Cliente 359",
+    "email": "cliente359@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-10-07T10:00:00Z"
+  },
+  {
+   "id": 360,
+   "dados_pessoais": {
+    "nome": "CLIENTE 360",
+    "email": "cliente360@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-02-17T10:00:00Z"
+  },
+  {
+   "id": 361,
+   "dados_pessoais": {
+    "nome": "CLIENTE 361",
+    "email": "cliente361email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-13T10:00:00Z"
+  },
+  {
+   "id": 362,
+   "dados_pessoais": {
+    "nome": "CLIENTE 362",
+    "email": "cliente362@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-01-09T10:00:00Z"
+  },
+  {
+   "id": 363,
+   "dados_pessoais": {
+    "nome": "Cliente 363",
+    "email": "cliente363@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-05-17T10:00:00Z"
+  },
+  {
+   "id": 364,
+   "dados_pessoais": {
+    "nome": "Cliente 364",
+    "email": "cliente364@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-01-14T10:00:00Z"
+  },
+  {
+   "id": 365,
+   "dados_pessoais": {
+    "nome": "Cliente 365",
+    "email": "cliente365@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-12-27T10:00:00Z"
+  },
+  {
+   "id": 366,
+   "dados_pessoais": {
+    "nome": "Cliente 366",
+    "email": "cliente366@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-14T10:00:00Z"
+  },
+  {
+   "id": 367,
+   "dados_pessoais": {
+    "nome": "Cliente 367",
+    "email": "cliente367@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "ba"
+   },
+   "criado_em": "2024-07-10T10:00:00Z"
+  },
+  {
+   "id": 368,
+   "dados_pessoais": {
+    "nome": "Cliente 368",
+    "email": "cliente368@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-10-03T10:00:00Z"
+  },
+  {
+   "id": 369,
+   "dados_pessoais": {
+    "nome": "CLIENTE 369",
+    "email": "cliente369@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-10-28T10:00:00Z"
+  },
+  {
+   "id": 370,
+   "dados_pessoais": {
+    "nome": "Cliente 370",
+    "email": "cliente370@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "sp"
+   },
+   "criado_em": "2024-04-23T10:00:00Z"
+  },
+  {
+   "id": 371,
+   "dados_pessoais": {
+    "nome": "CLIENTE 371",
+    "email": "cliente371@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-11T10:00:00Z"
+  },
+  {
+   "id": 372,
+   "dados_pessoais": {
+    "nome": "Cliente 372",
+    "email": "cliente372@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-11-09T10:00:00Z"
+  },
+  {
+   "id": 373,
+   "dados_pessoais": {
+    "nome": "Cliente 373",
+    "email": "cliente373email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-01-09T10:00:00Z"
+  },
+  {
+   "id": 374,
+   "dados_pessoais": {
+    "nome": "Cliente 374",
+    "email": "cliente374@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-01-19T10:00:00Z"
+  },
+  {
+   "id": 375,
+   "dados_pessoais": {
+    "nome": "Cliente 375",
+    "email": "cliente375@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-11-02T10:00:00Z"
+  },
+  {
+   "id": 376,
+   "dados_pessoais": {
+    "nome": "Cliente 376",
+    "email": "cliente376@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-08-28T10:00:00Z"
+  },
+  {
+   "id": 377,
+   "dados_pessoais": {
+    "nome": "Cliente 377",
+    "email": "cliente377@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-09-26T10:00:00Z"
+  },
+  {
+   "id": 378,
+   "dados_pessoais": {
+    "nome": "Cliente 378",
+    "email": "cliente378@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PE"
+   },
+   "criado_em": "2024-12-03T10:00:00Z"
+  },
+  {
+   "id": 379,
+   "dados_pessoais": {
+    "nome": "Cliente 379",
+    "email": "cliente379@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-06-08T10:00:00Z"
+  },
+  {
+   "id": 380,
+   "dados_pessoais": {
+    "nome": "Cliente 380",
+    "email": "cliente380@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pe"
+   },
+   "criado_em": "2024-07-04T10:00:00Z"
+  },
+  {
+   "id": 381,
+   "dados_pessoais": {
+    "nome": "Cliente 381",
+    "email": "cliente381@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-10-07T10:00:00Z"
+  },
+  {
+   "id": 382,
+   "dados_pessoais": {
+    "nome": "Cliente 382",
+    "email": "cliente382@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-12-19T10:00:00Z"
+  },
+  {
+   "id": 383,
+   "dados_pessoais": {
+    "nome": "Cliente 383",
+    "email": "cliente383@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-09-13T10:00:00Z"
+  },
+  {
+   "id": 384,
+   "dados_pessoais": {
+    "nome": "Cliente 384",
+    "email": "cliente384@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-06-24T10:00:00Z"
+  },
+  {
+   "id": 385,
+   "dados_pessoais": {
+    "nome": "Cliente 385",
+    "email": "cliente385@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-05-22T10:00:00Z"
+  },
+  {
+   "id": 386,
+   "dados_pessoais": {
+    "nome": "Cliente 386",
+    "email": "cliente386@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-02-16T10:00:00Z"
+  },
+  {
+   "id": 387,
+   "dados_pessoais": {
+    "nome": "Cliente 387",
+    "email": "cliente387@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "pr"
+   },
+   "criado_em": "2024-09-04T10:00:00Z"
+  },
+  {
+   "id": 388,
+   "dados_pessoais": {
+    "nome": "Cliente 388",
+    "email": "cliente388@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "BA"
+   },
+   "criado_em": "2024-08-13T10:00:00Z"
+  },
+  {
+   "id": 389,
+   "dados_pessoais": {
+    "nome": "Cliente 389",
+    "email": "cliente389email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-03-07T10:00:00Z"
+  },
+  {
+   "id": 390,
+   "dados_pessoais": {
+    "nome": "CLIENTE 390",
+    "email": "cliente390@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-02-06T10:00:00Z"
+  },
+  {
+   "id": 391,
+   "dados_pessoais": {
+    "nome": "Cliente 391",
+    "email": "cliente391@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-10-24T10:00:00Z"
+  },
+  {
+   "id": 392,
+   "dados_pessoais": {
+    "nome": "CLIENTE 392",
+    "email": "cliente392@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SP"
+   },
+   "criado_em": "2024-12-04T10:00:00Z"
+  },
+  {
+   "id": 393,
+   "dados_pessoais": {
+    "nome": "Cliente 393",
+    "email": "cliente393@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "PR"
+   },
+   "criado_em": "2024-09-23T10:00:00Z"
+  },
+  {
+   "id": 394,
+   "dados_pessoais": {
+    "nome": "Cliente 394",
+    "email": "cliente394@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "rs"
+   },
+   "criado_em": "2024-02-24T10:00:00Z"
+  },
+  {
+   "id": 395,
+   "dados_pessoais": {
+    "nome": "Cliente 395",
+    "email": "cliente395@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "MG"
+   },
+   "criado_em": "2024-07-21T10:00:00Z"
+  },
+  {
+   "id": 396,
+   "dados_pessoais": {
+    "nome": "CLIENTE 396",
+    "email": "cliente396@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RJ"
+   },
+   "criado_em": "2024-03-17T10:00:00Z"
+  },
+  {
+   "id": 397,
+   "dados_pessoais": {
+    "nome": "Cliente 397",
+    "email": "cliente397@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "mg"
+   },
+   "criado_em": "2024-11-28T10:00:00Z"
+  },
+  {
+   "id": 398,
+   "dados_pessoais": {
+    "nome": "Cliente 398",
+    "email": "cliente398@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "RS"
+   },
+   "criado_em": "2024-10-10T10:00:00Z"
+  },
+  {
+   "id": 399,
+   "dados_pessoais": {
+    "nome": "Cliente 399",
+    "email": "cliente399@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-08-12T10:00:00Z"
+  },
+  {
+   "id": 400,
+   "dados_pessoais": {
+    "nome": "CLIENTE 400",
+    "email": "cliente400@email.com"
+   },
+   "endereco": {
+    "cidade": "—",
+    "uf": "SC"
+   },
+   "criado_em": "2024-02-17T10:00:00Z"
+  }
+ ],
+ "total": 400
+}

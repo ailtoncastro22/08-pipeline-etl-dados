@@ -1,0 +1,16 @@
+cod_produto;descricao;categoria;preco
+P001;  Cadeira gamer  ;Móveis;1299
+P002;  Mesa escritório  ;Móveis;899
+P003;  Monitor 24  ;Periféricos;849
+P004;  Teclado  ;Periféricos;299
+P005;  Mouse  ;Periféricos;119
+P006;  Headset  ;Áudio;349
+P007;  Webcam  ;Vídeo;279
+P008;  Luminária  ;Móveis;159
+P009;  Suporte notebook  ;Acessórios;129
+P010;  Hub USB  ;Acessórios;189
+P011;  Cabo HDMI  ;Acessórios;49
+P012;  Mousepad  ;Acessórios;59
+P013;  Microfone  ;Áudio;459
+P014;  SSD 512GB  ;Hardware;389
+P015;  Roteador  ;Rede;329

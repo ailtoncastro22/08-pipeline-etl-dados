@@ -1,0 +1,16 @@
+14:44:28 | INFO  | EXTRAÇÃO
+14:44:28 | INFO  |   pedidos    3060 registros
+14:44:28 | INFO  |   clientes    400 registros
+14:44:28 | INFO  |   produtos     15 registros
+14:44:28 | INFO  | TRANSFORMAÇÃO
+14:44:28 | INFO  |   60 duplicatas removidas
+14:44:28 | INFO  |   pedidos rejeitados: cliente inexistente  147
+14:44:28 | INFO  |   pedidos rejeitados: valor ausente        15
+14:44:28 | INFO  |   clientes com e-mail inválido (mantidos e sinalizados): 14
+14:44:28 | INFO  | CARGA -> warehouse.db
+14:44:28 | INFO  |   dim_cliente    400 linhas
+14:44:28 | INFO  |   dim_produto     15 linhas
+14:44:28 | INFO  |   dim_data       365 linhas
+14:44:28 | INFO  |   fato_vendas   2838 linhas
+14:44:28 | INFO  |   ✔ integridade referencial OK
+14:44:29 | INFO  | Pipeline concluído em 0.72s

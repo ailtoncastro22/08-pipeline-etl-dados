@@ -7,7 +7,7 @@ A pipeline that **extracts** data from 3 sources in different formats, **cleans 
 ![Revenue by category](outputs/receita_por_categoria.png)
 
 ## 🖥️ Interactive demo
-**[Open the demo →](https://ailtoncastro22.github.io/demos/etl.html)** (interface in Portuguese): data quality funnel, before × after of cleaned rows, rejected rows with the reason, and a SQL console over the data warehouse.
+**[Open the demo →](https://ailtoncastro22.github.io/demos/etl.html?lang=en)** (in English, with a PT/EN switch): data quality funnel, before × after of cleaned rows, rejected rows with the reason, and a SQL console over the data warehouse.
 
 To build it locally: `python src/dashboard.py` creates [`outputs/dashboard.html`](outputs/dashboard.html), a self-contained HTML file that opens straight in the browser.
 
@@ -90,4 +90,4 @@ pytest -q                      # runs the tests
 ## 🛠️ Technologies
 Python · pandas · SQLite · SQL (DDL, views) · pytest · logging · Dimensional modeling
 
-> The data, logs and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.

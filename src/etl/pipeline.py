@@ -98,13 +98,18 @@ def grafico_view() -> None:
 
     with sqlite3.connect(DB) as con:
         df = pd.read_sql("SELECT * FROM vw_vendas_mensais", con)
-    tab = df.pivot_table(index="mes", columns="categoria", values="receita", aggfunc="sum").fillna(0) / 1e3
+    from src import estilo
+    estilo.aplicar()
+    tab = df.pivot_table(index="mes", columns="categoria", values="receita", aggfunc="sum").fillna(0)
     tab = tab[tab.sum().sort_values(ascending=False).index]
-    ax = tab.plot.area(figsize=(10, 4.8), colormap="tab10", alpha=0.85)
-    ax.set(title="Receita mensal por categoria (R$ mil) — lida da view vw_vendas_mensais", xlabel="Mês", ylabel="")
-    ax.legend(frameon=False, ncol=4, fontsize=8, loc="upper left")
-    ax.spines[["top", "right"]].set_visible(False)
-    plt.tight_layout()
+    fig, ax = plt.subplots(figsize=(10, 4.8))
+    ax.stackplot(tab.index, tab.T.values, labels=tab.columns, colors=estilo.PALETA[:len(tab.columns)], alpha=0.92,
+                 edgecolor="white", linewidth=0.6)
+    ax.set_xticks(tab.index, [estilo.MESES[m - 1] for m in tab.index])
+    ax.set_xlim(tab.index.min(), tab.index.max())
+    ax.yaxis.set_major_formatter(estilo.fmt_reais("mil"))
+    ax.set_title("Receita mensal por categoria em 2025, lida da view vw_vendas_mensais")
+    ax.legend(ncol=4, fontsize=8.5, loc="upper left", bbox_to_anchor=(0, -0.08))
     plt.savefig(BASE / "outputs" / "receita_por_categoria.png", dpi=150)
 
 

@@ -1,5 +1,7 @@
 # 🔁 Pipeline ETL: de dados sujos a um Data Warehouse
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Pipeline que **extrai** dados de 3 fontes em formatos diferentes, **limpa e valida** cada registro e **carrega** em um data warehouse SQLite com **modelo estrela**, pronto para BI. Tem logs, rastreio de rejeitados, checagem de integridade e **testes automatizados**.
 
 ![Receita por categoria](outputs/receita_por_categoria.png)

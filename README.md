@@ -4,6 +4,11 @@ Pipeline que **extrai** dados de 3 fontes em formatos diferentes, **limpa e vali
 
 ![Receita por categoria](outputs/receita_por_categoria.png)
 
+## 🖥️ Demo interativa
+**[Abrir a demo →](https://ailtoncastro22.github.io/demos/etl.html)**: funil de qualidade, antes × depois das linhas limpas, rejeitados com motivo e console SQL sobre o data warehouse.
+
+Para gerar localmente: `python src/dashboard.py` cria [`outputs/dashboard.html`](outputs/dashboard.html), um HTML autocontido que abre direto no navegador.
+
 ## 🏗️ Arquitetura
 ```mermaid
 flowchart LR

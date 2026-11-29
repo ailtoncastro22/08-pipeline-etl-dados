@@ -1,4 +1,5 @@
 """Funções de transformação puras (sem I/O) — fáceis de testar."""
+import math
 import re
 
 import pandas as pd
@@ -9,13 +10,19 @@ UFS_VALIDAS = {"AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT",
 
 
 def parse_moeda_brl(valor) -> float | None:
-    """'R$ 1.234,56' -> 1234.56 ; vazio/None -> None"""
+    """'R$ 1.234,56' -> 1234.56 ; vazio/None/lixo/inf/nan -> None (o pedido é rejeitado como 'valor ausente').
+
+    Nunca lança exceção: um único registro sujo não pode abortar a carga inteira."""
     if valor is None or (isinstance(valor, float) and pd.isna(valor)):
         return None
     texto = str(valor).replace("R$", "").replace(" ", "").strip()
     if not texto:
         return None
-    return float(texto.replace(".", "").replace(",", "."))
+    try:
+        numero = float(texto.replace(".", "").replace(",", "."))
+    except ValueError:
+        return None
+    return numero if math.isfinite(numero) else None
 
 
 def parse_data(valor: str) -> pd.Timestamp | None:

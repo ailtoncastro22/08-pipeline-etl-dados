@@ -85,7 +85,8 @@ def carregar(tabelas: dict) -> None:
         # Checagem de qualidade pós-carga: integridade referencial
         orfaos = con.execute("""SELECT COUNT(*) FROM fato_vendas f LEFT JOIN dim_cliente c USING (cliente_id)
                                 WHERE c.cliente_id IS NULL""").fetchone()[0]
-        assert orfaos == 0, f"{orfaos} vendas sem cliente"
+        if orfaos:  # if/raise em vez de assert: assert é removido quando o Python roda com -O
+            raise ValueError(f"Integridade referencial violada: {orfaos} vendas sem cliente")
         log.info("  ✔ integridade referencial OK")
 
 
